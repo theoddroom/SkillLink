@@ -1,0 +1,26 @@
+{
+  "name": "skilllink-backend",
+  "version": "1.0.0",
+  "description": "SkillLink API server (Express + Supabase + Gemini)",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.118.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "helmet": "^8.0.0",
+    "multer": "^2.0.0"
+  },
+  "devDependencies": {
+    "pg": "^8.23.1"
+  }
+}
